@@ -10,4 +10,3 @@ console.log(_dirname);
 //sh.enablesharding("")
 //sh.shardCollection(".",{})
 //sh.addshardto zone(shard1,"")
-//sh.addzonetorange("",{},{})
